@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>三两闲语</title>
+    <link>https://aiden-092.github.io/sanliangxianyu/</link>
+    <language>zh-cn</language>
+    <description>“三两闲语”是一档两个人闲聊财经的播客。不聊暴富，不荐股，不喊单。我们想做的事很简单：把新闻里那些吓人的词——流动性、加息、估值、产业链——掰开揉碎，用大白话讲清楚：它到底是怎么回事，又跟你的钱有什么关系。一个人负责问，问的都是普通人真想问的问题；一个人负责讲，讲不明白不算完。每周一早上更新，陪你通勤，也陪你开盘前热个身。三两闲语，酒不多，话管够。</description>
+    <itunes:author>三两闲语</itunes:author>
+    <itunes:summary>“三两闲语”是一档两个人闲聊财经的播客。不聊暴富，不荐股，不喊单。我们想做的事很简单：把新闻里那些吓人的词——流动性、加息、估值、产业链——掰开揉碎，用大白话讲清楚：它到底是怎么回事，又跟你的钱有什么关系。一个人负责问，问的都是普通人真想问的问题；一个人负责讲，讲不明白不算完。每周一早上更新，陪你通勤，也陪你开盘前热个身。三两闲语，酒不多，话管够。</itunes:summary>
+    <itunes:owner>
+      <itunes:name>三两闲语</itunes:name>
+      <itunes:email></itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://aiden-092.github.io/sanliangxianyu/cover.jpg" />
+    <itunes:category text="Business" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <atom:link href="https://aiden-092.github.io/sanliangxianyu/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>英伟达11天换帅又复职：AI产业链的钱，到底谁赚走了？</title>
+      <description><![CDATA[<p>英伟达 11 天换帅又复职，AI 产业链的钱到底谁赚走了？这一期用大白话聊 AI 产业链的钱是怎么流转的。</p>]]></description>
+      <pubDate>Fri, 27 Nov 2026 03:34:00 GMT</pubDate>
+      <guid isPermaLink="false">6dfac9d8-3295-4d84-8339-2bac32f3fcbd</guid>
+      <enclosure url="https://aiden-092.github.io/sanliangxianyu/episodes/ep02.mp3" length="13680813" type="audio/mpeg" />
+      <itunes:duration>00:14:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>美股暴跌、比特币跌破6万美元、黄金也在跌：全球市场正在发生什么？</title>
+      <description><![CDATA[<p>股票、比特币、黄金为什么会一起跌？这一期用大白话聊清“流动性危机”：到底什么是流动性、杠杆怎么把小跌放大成踩踏、为什么危机里被卖掉的往往是最好卖的资产。</p>]]></description>
+      <pubDate>Sun, 22 Nov 2026 03:31:00 GMT</pubDate>
+      <guid isPermaLink="false">c31815bc-d006-4e4a-a1a8-e23f377c9edc</guid>
+      <enclosure url="https://aiden-092.github.io/sanliangxianyu/episodes/ep01.mp3" length="20570214" type="audio/mpeg" />
+      <itunes:duration>00:21:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
